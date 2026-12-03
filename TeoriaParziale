@@ -1,0 +1,8 @@
+Dangling reference:
+Si verifica quando un puntatore o un riferimento continuano a puntare ad un area di memoria che è stata liberara o deallocata.
+
+Memory leak:
+Si verifica quando un programma alloca dinamicamente un area di memoria, smette di usarla ma non la libera, perdendo però l'accesso a quell'area.
+
+garbage collection:
+meccanismo di gestione della memoria automatico che elimina dati che non vengono più utilizzati.
