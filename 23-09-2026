@@ -6,7 +6,7 @@ code . -> apre l'editor direttamente sulla cartella corrente
 il compilatore riporta messaggi di allerta ed errore
 compilare -> gcc -o name sourceName
  regole Backus-Naur Form: numero naturale
-<naturale> ::= 0|<cifra nmon nulla> [<cifra>]*
+<naturale> ::= 0|<cifra non nulla> [<cifra>]*
 <naturale> ::=  1|2|3...|9
 simboli terminali (0,1,2...)
 simboli non terminali (<numero>)
