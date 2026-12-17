@@ -1,3 +1,54 @@
+1) Che cosa sono gli array?
+Descrivere in particolare la rappresentazione in memoria e le modalità di scrittura e lettura in linguaggio c?
+
+Un array è una struttura dati che contiene un numero definito di variabili dello stesso tipo, ognuna identificata da un indice univoco, la lettura avviene tramite assegnazione diretta (=), oppure con un ciclo for, la scrittura avviene tramite ciclo for, in memoria occupa una porzione continua in base al tipo di dato. 
+
+2) Qualè la differenza tra passaggio dei parametri per valore e passaggio per riferimento?
+Quali modalità di passaggio sono possibili in c?
+
+Il passaggio per valore avviene fornendo una copia della variabile originale mentre quelle per riferimento lavorano sulla variabile originale tramite l'indirizzo di memoria.
+In c esistono entrambi i passaggi, quello per valore passa una copia del dato, quello per riferimento passa l'indirizzo del dato tramite puntatore.
+
+3) Che cosa sono valore ed effetto di una espressione? 
+Se i è una variabile interna di valore pari all'ultima cifra del numero di matricola del candidato, quali sono valore ed effetto dell'espressione i=i++?
+
+Il valore è il risultato che si ottiene dall'espressione, mentre l'effetto è ciò che modifica all'interno del programma.
+Il valore è il valore di i all'inizio prima che venga incrementata, l'effetto è l'incremento ossia il valore che assume i dopo i++.
+
+4) A cosa serve e da cosa è composto un record di attivazione (o stack frame)?
+
+Il record di attivazione memorizza tutte le informazioni utili per gestire la chiamata di una funzione e permettere il corretto ritorno alla funzione chiamante.
+Il record di attivazione è composto da:
+-Parametri di funzione
+-Variabili locali
+-Indirizzo di ritorno
+-Puntatore al record precedente
+-Registri salvati
+
+5) Che cos'è una lista collegata?
+Quali sono i suoi vantaggi e svantaggi rispetto a un array?
+
+Una lista collegata è una struttura dati dinamica con ogni elemento chiamato nodo, ogni nodo contiene un campo dati con il valore da memorizzare e un puntatore che contiene l'indirizzo del nodo successivo.
+
+I vantaggi sono:
+i dati vengono memorizzati in celle di memoria non consecutive e che la dimensione può variare durante l'esecuzione del programma.
+
+Gli svantaggi sono:
+ogni nodo richiede memoria aggiuntiva, nmon possono essere usate con gli indici e rendono il codice più complesso .
+
+6) Che cosa sono struct e union e in cosa differiscono?
+In quali casi è opportuno l'uso di uno o dell'altro?
+
+Una struct permette di ragruppare più campi sotto una sola struttura dati, la union fa la stessa cosa solo che condivide la stessa area di memoria a differenza della struct che ogni campo ha la propria area di memoria.
+Si usa la struct quando hai un entità complessa con campi distinti da usare contemporaneamente, mentre si usa la union per contenere variabili di tipi diversi con un utilizzo alterno e per risparmiare memoria.
+
+7) Che cosa si intende per iterazione?
+In quali modi si può implementare l'iterazione nel linguaggio c?
+
+L'iterazione è quel processo dove si ripete una porzione di codice fino al diventare falsa di una determinata condizione, l'iterazione si applica principalmente tramite i 3 principali cicli (for, while e do-while).
+
+**Sapere memory leakl, dangling reference e garbage collection**
+
 Dangling reference:
 Si verifica quando un puntatore o un riferimento continuano a puntare ad un area di memoria che è stata liberara o deallocata.
 
