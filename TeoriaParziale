@@ -34,7 +34,7 @@ I vantaggi sono:
 i dati vengono memorizzati in celle di memoria non consecutive e che la dimensione può variare durante l'esecuzione del programma.
 
 Gli svantaggi sono:
-ogni nodo richiede memoria aggiuntiva, nmon possono essere usate con gli indici e rendono il codice più complesso .
+ogni nodo richiede memoria aggiuntiva, non possono essere usate con gli indici e rendono il codice più complesso .
 
 6) Che cosa sono struct e union e in cosa differiscono?
 In quali casi è opportuno l'uso di uno o dell'altro?
